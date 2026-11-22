@@ -6,18 +6,16 @@ but the order below is the plan. Ideas and feedback are welcome in the
 
 ## Next
 
-### A library of panel drawings
+### More panels in the library
 
-- One drawing per panel in the repository, marked **verified** (checked on a real panel) or **unverified** (made from
-  pictures).
-- When the bridge finds a panel, it uses the drawing from the library. Unverified drawings are clearly marked, with a
-  hint to check them with *Walk through one by one*.
-- Real PIDs and LED order for panels we do not have are researched first, not guessed. Contributions from owners of
-  other panels are what will make the library grow – see
-  [CONTRIBUTING.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CONTRIBUTING.md).
+The library has the four panels that have been checked on real hardware. Public sources do not give reliable PIDs
+and LED order for other panels (such as **Control Panel #3**), so they are not guessed – they are added when owners
+send them in with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml).
 
 ## Done
 
+- **1.6** – [Library of panel drawings](Panel-drawings), marked verified or unverified; library drawings can be
+  changed to suit your panel, and reset again. A form for sending in new panels.
 - **1.5** – [Drawing editor](Panel-drawings) in the control panel: drag LEDs into place, draw boxes and trace a photo
   of your own panel – no more measuring by hand.
 - **1.4** – Automatic device detection: a starter `config.json` from the connected devices, and **Find new

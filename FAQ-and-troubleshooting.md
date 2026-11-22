@@ -24,7 +24,7 @@ That is what the Virpil hardware supports: 0, 64, 128 and 255 per colour channel
 
 **How do I update to a new version?**
 Quit the bridge, replace `VirpilLedBridge.exe` with the new one, and start it again. Your own `config.json` is not in the zip,
-so it is never overwritten. If you have changed `layouts.json`, keep your copy.
+so it is never overwritten – and neither is `layouts.json` with your own drawings (from 1.6 it is not in the zip either).
 
 ## Troubleshooting
 

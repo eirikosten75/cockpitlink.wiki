@@ -1,7 +1,7 @@
 # Supported devices
 
 Any Virpil device whose LEDs can be set with `VPC_LED_Control.exe` should work. The devices below have been tested
-and have a ready-made [drawing](Panel-drawings) in the control panel.
+and are in the [drawing library](Panel-drawings), so they get a ready-made drawing in the control panel.
 
 | Device | PID | LEDs (command numbers) | Drawing |
 |---|---|---|---|
@@ -25,8 +25,8 @@ It will most likely still work:
 2. Use **Setup → Try command number** or **Walk through one by one** in the control panel to find and name its LEDs.
 3. It is shown as a grid in the control panel. Press **Make drawing** on its card to draw it yourself – see [Panel drawings](Panel-drawings).
 
-Please tell us in an [issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) when you have it
-working, so it can be added here.
+When you have it working, please send its details with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml), so it can be
+added to the library and to this list.
 
 ## LEDs controlled by the device itself
 

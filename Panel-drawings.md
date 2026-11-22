@@ -1,9 +1,23 @@
 # Panel drawings
 
-The control panel draws your Virpil panels with each LED where it is on the real panel. The drawings live in
-`layouts.json` next to `config.json`. Panels without a drawing are shown as a simple grid, which works just as well.
+The control panel draws your Virpil panels with each LED where it is on the real panel. Panels without a drawing are
+shown as a simple grid, which works just as well.
 
-Changes to `layouts.json` show up in the control panel within a second – no restart or rebuild needed.
+## Where the drawings come from (1.6 and later)
+
+- **The library** – drawings built into the bridge, one file per panel in the
+  [`layouts`](https://github.com/eirikosten75/virpil-led-bridge/tree/main/layouts) folder. Each is marked
+  **verified** (checked on a real panel) or **unverified** (made from pictures – the control panel then says so under
+  the drawing, and you should check it with *Setup → Walk through one by one*).
+- **Your own drawings and changes** – in `layouts.json` next to `config.json`. A drawing there wins over the library
+  drawing for the same PID. Updates never touch this file, and it is not in the zip.
+
+Under each drawing the control panel says which it is: *Library drawing*, *Library drawing, changed by you* or *Your
+own drawing*. Changes to `layouts.json` show up within a second – no restart or rebuild needed.
+
+**Changing a library drawing:** just press **Edit drawing** and save – your version is stored in `layouts.json`. To
+undo it, open the editor and press **Go back to the library drawing**. Your own drawings of other panels can be
+removed the same way (**Delete this drawing**).
 
 ## Make or change a drawing in the control panel (1.5 and later)
 
@@ -18,7 +32,7 @@ Press **Edit drawing** on the device's card (**Make drawing** if it has none yet
 3. **LEDs not on the drawing** are listed on the right: click one to put it on the drawing, or use **Place the rest in
    a grid**.
 4. **Boxes** for switches, knobs and levers: **+ Box**, drag it into place and drag the blue corner to change the size.
-5. **Save drawing**. The old `layouts.json` is copied to `backups` first. **Undo** (Ctrl+Z) works until you save.
+5. **Save drawing**. It is saved in your `layouts.json`; the old one is copied to `backups` first. **Undo** (Ctrl+Z) works until you save.
 
 Tick **Show the photo in the control panel too** if you want the photo behind the drawing in the normal view as well.
 Left- and right-hand panels that share a drawing with `same_as` are saved into the shared drawing, so both change.
@@ -60,10 +74,12 @@ LEDs that exist in `config.json` but not in the drawing are shown in a grid unde
 
 - Start with only the LEDs and add `deco` later – the LEDs are what matters.
 - Labels sit above the LED, so leave a little space above buttons near the top edge.
-- If the file has an error, the control panel says so and uses the built-in drawings until it is fixed.
+- If `layouts.json` has an error, the control panel says so and uses only the library drawings until it is fixed.
 
 ## Share your drawing
 
-Drawings of more Virpil panels are very welcome. Open a pull request that adds your panel to `layouts.json`, or paste
-the entry into an [issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) with a photo of the
-panel. See [Supported devices](Supported-devices) for what is already there.
+Drawings of more Virpil panels are very welcome – they make the library grow. Fill in the
+[panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml) with the PID, the LED names and numbers and your drawing from
+`layouts.json`, or open a pull request that adds a file to the `layouts` folder (see
+[CONTRIBUTING.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CONTRIBUTING.md)). See
+[Supported devices](Supported-devices) for what is already there.
