@@ -1,0 +1,1 @@
+Virpil LED Bridge is free software under the [GPL-3.0](https://github.com/eirikosten75/virpil-led-bridge/blob/main/LICENSE) · Not affiliated with Virpil Controls or Microsoft · [Report an issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose)

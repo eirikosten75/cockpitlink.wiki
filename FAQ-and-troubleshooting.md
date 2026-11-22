@@ -1,0 +1,70 @@
+# FAQ and troubleshooting
+
+## Questions
+
+**Do I need Python?**
+No. The exe from the [Releases page](https://github.com/eirikosten75/virpil-led-bridge/releases/latest) has everything
+built in. Python is only needed if you want to change the code.
+
+**Do I need SPAD.neXt, MobiFlight or FSUIPC?**
+No. The bridge reads simvars and [LVARs](Using-LVARs) directly through SimConnect. You can still use SPAD.neXt or a
+script to send commands to the bridge's API (see the README).
+
+**MSFS 2020 or 2024?**
+Both use SimConnect the same way. LVAR support has been tested in MSFS 2024.
+
+**Does it change anything in MSFS?**
+No. It only reads values from the sim.
+
+**Can several rules use the same LED?**
+Yes – they are checked top to bottom and the last one that sets the LED wins.
+
+**Why only four brightness levels?**
+That is what the Virpil hardware supports: 0, 64, 128 and 255 per colour channel. Other values are rounded.
+
+**How do I update to a new version?**
+Quit the bridge, replace `VirpilLedBridge.exe` with the new one, and start it again. Keep your own `config.json` and
+`layouts.json`.
+
+## Troubleshooting
+
+**Nothing lights up**
+1. Check the **Log** in the control panel – every LED command is logged.
+2. Check that the path to `VPC_LED_Control.exe` in `config.json` is right.
+3. Test by hand from a command prompt:
+   `"C:\Program Files (x86)\VPC Software Suite\tools\VPC_LED_Control.exe" 3344 025B 05 00 FF 00`
+   (use your own PID). If that does not light the LED, the problem is outside the bridge.
+
+**“Could not find VPC_LED_Control.exe”**
+The path in `config.json` is wrong, or the VPC Software Suite is not installed.
+
+**VPC_LED_Control fails**
+It must be the same version as the VPC Configuration Tool your firmware setup was made with.
+
+**MSFS shows as not connected**
+Start MSFS first and load a flight; the bridge connects automatically and retries every 5 seconds.
+
+**A rule does nothing**
+Open it in the rule editor and look at the live value and which state is highlighted. Check the device and LED names,
+and that the rule is switched on.
+
+**An LVAR always reads 0**
+Probably a spelling mistake – see [Using LVARs](Using-LVARs#tips).
+
+**The LED flickers between two colours**
+Two rules (or a rule and the device itself) set the same LED. See
+[Supported devices](Supported-devices#leds-controlled-by-the-device-itself).
+
+**The control panel looks out of date**
+Press F5. It also reloads itself when the bridge restarts.
+
+**Startup takes a while**
+At start, every LED gets its base colour one at a time through `VPC_LED_Control.exe`, which takes some seconds per
+device.
+
+**Antivirus or SmartScreen warning**
+Exes built with PyInstaller are sometimes flagged by mistake. Choose *More info → Run anyway*, add an exception for
+the folder, or run from Python.
+
+Still stuck? [Open an issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) with the version,
+your devices and the relevant lines from the log.
