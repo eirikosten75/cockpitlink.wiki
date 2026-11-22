@@ -6,19 +6,7 @@ but the order below is the plan. Ideas and feedback are welcome in the
 
 ## Next
 
-### 1. Drawing editor in the control panel
-
-Making a [panel drawing](Panel-drawings) today means measuring positions by hand. The plan is an **Edit drawing**
-mode in the control panel:
-
-- Drag the LEDs to where they are on the panel, and draw outlines for switches, knobs and levers.
-- Optionally use a photo of your panel as a background while drawing (kept on your PC, not shared).
-- Saved straight to `layouts.json`.
-
-Together with *Walk through one by one*, anyone with a new panel can then map and draw it in a few minutes – and
-share it.
-
-### 2. A library of panel drawings
+### A library of panel drawings
 
 - One drawing per panel in the repository, marked **verified** (checked on a real panel) or **unverified** (made from
   pictures).
@@ -30,6 +18,8 @@ share it.
 
 ## Done
 
+- **1.5** – [Drawing editor](Panel-drawings) in the control panel: drag LEDs into place, draw boxes and trace a photo
+  of your own panel – no more measuring by hand.
 - **1.4** – Automatic device detection: a starter `config.json` from the connected devices, and **Find new
   devices** in the control panel. `config.json` is no longer shipped, so updates never overwrite it.
 - **1.3.3** – Faster start and quit: panels are written in parallel, and LEDs driven by rules come first

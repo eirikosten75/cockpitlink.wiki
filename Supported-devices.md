@@ -23,7 +23,7 @@ It will most likely still work:
 1. The bridge finds it on the first start, or with **Find new devices** in the control panel, and takes its LEDs from
    the VPC Configuration Tool profile.
 2. Use **Setup → Try command number** or **Walk through one by one** in the control panel to find and name its LEDs.
-3. It is shown as a grid in the control panel. You can make a drawing yourself – see [Panel drawings](Panel-drawings).
+3. It is shown as a grid in the control panel. Press **Make drawing** on its card to draw it yourself – see [Panel drawings](Panel-drawings).
 
 Please tell us in an [issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) when you have it
 working, so it can be added here.

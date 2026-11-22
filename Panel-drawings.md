@@ -5,7 +5,25 @@ The control panel draws your Virpil panels with each LED where it is on the real
 
 Changes to `layouts.json` show up in the control panel within a second – no restart or rebuild needed.
 
-## Make a drawing for a new panel
+## Make or change a drawing in the control panel (1.5 and later)
+
+Press **Edit drawing** on the device's card (**Make drawing** if it has none yet).
+
+1. **Load a photo** (optional): take a photo of the panel straight from the front, crop it to the panel face and
+   choose it with **Photo …**. Press **Match photo shape** so the drawing gets the same proportions. The photo stays
+   on your PC in the `photos` folder next to `config.json` – it is not part of `layouts.json`.
+2. **Move the LEDs** onto the buttons and lamps: drag them, or select one and use the arrow keys (Shift = larger
+   steps). Under *Selected* you can change the shape (button, round or long lamp) and the label, and press **Blink on
+   the panel** to see which LED it is.
+3. **LEDs not on the drawing** are listed on the right: click one to put it on the drawing, or use **Place the rest in
+   a grid**.
+4. **Boxes** for switches, knobs and levers: **+ Box**, drag it into place and drag the blue corner to change the size.
+5. **Save drawing**. The old `layouts.json` is copied to `backups` first. **Undo** (Ctrl+Z) works until you save.
+
+Tick **Show the photo in the control panel too** if you want the photo behind the drawing in the normal view as well.
+Left- and right-hand panels that share a drawing with `same_as` are saved into the shared drawing, so both change.
+
+## Make a drawing by hand
 
 1. **Take a photo** of the panel straight from the front, as square-on as possible.
 2. **Crop** it to the panel face. Note the width and height in pixels – this becomes `aspect`, e.g. `"1120 / 1300"`.
