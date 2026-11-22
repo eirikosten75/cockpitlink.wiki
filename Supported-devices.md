@@ -12,14 +12,16 @@ and have a ready-made [drawing](Panel-drawings) in the control panel.
 | VPC MongoosT-50CM3 throttle | `0198` | 6 (05–10): B1–B6 | ✅ |
 
 Command numbers 01–04 are the device LEDs and 05–24 the LEDs on the board, in the same order as in VPC Configuration
-Tool. The mapping from command number to the physical button is in the example `config.json`, and was checked against
-the real panels.
+Tool. The mapping from command number to the physical button is in `config.example.json`, and was checked against
+the real panels. These panels are set up complete when the bridge finds them – by PID, or by product name if the
+PID has been changed.
 
 ## Your device is not in the list?
 
 It will most likely still work:
 
-1. Add the device to `devices` in `config.json` with its `vid` (`3344`) and `pid` (shown in VPC Configuration Tool).
+1. The bridge finds it on the first start, or with **Find new devices** in the control panel, and takes its LEDs from
+   the VPC Configuration Tool profile.
 2. Use **Setup → Try command number** or **Walk through one by one** in the control panel to find and name its LEDs.
 3. It is shown as a grid in the control panel. You can make a drawing yourself – see [Panel drawings](Panel-drawings).
 

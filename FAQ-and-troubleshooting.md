@@ -23,8 +23,8 @@ Yes – they are checked top to bottom and the last one that sets the LED wins.
 That is what the Virpil hardware supports: 0, 64, 128 and 255 per colour channel. Other values are rounded.
 
 **How do I update to a new version?**
-Quit the bridge, replace `VirpilLedBridge.exe` with the new one, and start it again. Keep your own `config.json` and
-`layouts.json`.
+Quit the bridge, replace `VirpilLedBridge.exe` with the new one, and start it again. Your own `config.json` is not in the zip,
+so it is never overwritten. If you have changed `layouts.json`, keep your copy.
 
 ## Troubleshooting
 

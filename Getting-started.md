@@ -16,30 +16,35 @@ This walks you from download to your first working LED. It takes about 15 minute
    [latest release](https://github.com/eirikosten75/virpil-led-bridge/releases/latest).
 2. Unzip it to a folder you can write to, for example `Documents\VirpilLedBridge`. Avoid `C:\Program Files` – the
    bridge saves your settings next to the exe.
-3. Open `config.json` in Notepad and check that `vpc_led_control.exe` points to your `VPC_LED_Control.exe`. The default
-   is `C:\Program Files (x86)\VPC Software Suite\tools\VPC_LED_Control.exe`.
+3. Plug in your Virpil devices before the first start.
 
 > Windows may warn that the exe is from an unknown publisher. Choose **More info → Run anyway**. Some antivirus tools
 > flag exes built with PyInstaller by mistake; add an exception for the folder if needed.
 
 ## 3. Start it
 
-Double-click `VirpilLedBridge.exe`. Nothing opens – look for the icon in the system tray (it may be hidden under the
+Double-click `VirpilLedBridge.exe`. On the first start it finds your Virpil devices and writes your own
+`config.json` next to the exe. Nothing opens – look for the icon in the system tray (it may be hidden under the
 **^** arrow). Double-click it to open the **control panel** at http://127.0.0.1:8765/.
 
 The version number is shown next to the title and at the top of the tray icon's right-click menu.
 
-## 4. Tell the bridge about your devices
+## 4. Check your devices
 
-The included `config.json` is the author's own setup, so your devices will probably differ. Each device is listed with
-its USB **PID** – VPC Configuration Tool shows it, and Virpil's VID is always `3344`.
+The control panel shows a card for each device the bridge found:
 
-1. Edit the `devices` section in `config.json` so it lists your devices (name, `vid`, `pid`) – you can start with an
-   empty `leds` list. Press **Reload config** in the control panel.
-2. Press **Setup** on the device's card and use **Try command number** to find the LEDs. Command numbers 05–24 are
-   usually the LEDs on the board.
-3. Or press **Walk through one by one**: each LED blinks white on the real panel in turn – type a name (e.g. `b3`) and
-   press Enter.
+- **Known panels** (see [Supported devices](Supported-devices)) come complete: LED names, a drawing and example
+  rules (gear, flaps, parking brake, lights and more).
+- **Other devices** get the LEDs from their newest VPC Configuration Tool profile, named `led01`, `led02` … If there
+  is no profile, LEDs 05–24 are guessed. Press **Setup** on the card and **Walk through one by one**: each LED blinks
+  white on the real panel in turn – type a name (e.g. `b3`) and press Enter. **Try command number** finds LEDs that
+  are missing.
+- Devices whose profile has no LEDs (most sticks) are left out.
+
+Plugged in a device later? Press **Find new devices** at the top of the control panel and tick the ones to add.
+
+If the log says it cannot find `VPC_LED_Control.exe`, fix `vpc_led_control.exe` in `config.json` (normally
+`C:\Program Files (x86)\VPC Software Suite\tools\VPC_LED_Control.exe`) and press **Reload config**.
 
 See [Supported devices](Supported-devices) for panels that already have a drawing in the control panel.
 
