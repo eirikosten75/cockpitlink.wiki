@@ -44,12 +44,6 @@ share it.
   other panels are what will make the library grow – see
   [CONTRIBUTING.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CONTRIBUTING.md).
 
-## Other ideas
-
-- **Installer (MSI)** with a Start menu shortcut, and settings stored in `%APPDATA%` so the program can live in
-  `Program Files`.
-- **Shared rule sets per aircraft** – import ready-made rules for an aircraft.
-
 ## Done
 
 - **1.3.3** – Faster start and quit: panels are written in parallel, and LEDs driven by rules come first
