@@ -14,6 +14,7 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **1.9** – LED control status in the top bar (VPC_LED_Control found, writes OK, devices plugged in).
 - **1.8** – Grip LEDs on stick bases, *Use a library drawing*, and more devices in the drawing library (see
   [Supported devices](Supported-devices)).
 - **1.7** – [Aircraft profiles](Aircraft-profiles): extra rules for some aircraft, switched automatically from the
