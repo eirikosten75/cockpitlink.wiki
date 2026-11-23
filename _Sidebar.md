@@ -4,6 +4,7 @@
 - [Getting started](Getting-started)
 - [Rule cookbook](Rule-cookbook)
 - [Using LVARs](Using-LVARs)
+- [Aircraft profiles](Aircraft-profiles)
 
 **Devices**
 - [Supported devices](Supported-devices)

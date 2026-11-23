@@ -14,6 +14,8 @@ send them in with the [panel information form](https://github.com/eirikosten75/v
 
 ## Done
 
+- **1.7** – [Aircraft profiles](Aircraft-profiles): extra rules for some aircraft, switched automatically from the
+  aircraft name or by hand, with export and import. The control panel is organised in tabs.
 - **1.6** – [Library of panel drawings](Panel-drawings), marked verified or unverified; library drawings can be
   changed to suit your panel, and reset again. A form for sending in new panels.
 - **1.5** – [Drawing editor](Panel-drawings) in the control panel: drag LEDs into place, draw boxes and trace a photo

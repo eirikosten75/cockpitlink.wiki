@@ -21,7 +21,7 @@ removed the same way (**Delete this drawing**).
 
 ## Make or change a drawing in the control panel (1.5 and later)
 
-Press **Edit drawing** on the device's card (**Make drawing** if it has none yet).
+Open the **Drawings** tab and choose the panel, or press **Edit drawing** on the panel in the *Panels* tab (**Make drawing** if it has none yet). (In 1.6 and older the editor opens as a window.)
 
 1. **Load a photo** (optional): take a photo of the panel straight from the front, crop it to the panel face and
    choose it with **Photo …**. Press **Match photo shape** so the drawing gets the same proportions. The photo stays
@@ -32,7 +32,7 @@ Press **Edit drawing** on the device's card (**Make drawing** if it has none yet
 3. **LEDs not on the drawing** are listed on the right: click one to put it on the drawing, or use **Place the rest in
    a grid**.
 4. **Boxes** for switches, knobs and levers: **+ Box**, drag it into place and drag the blue corner to change the size.
-5. **Save drawing**. It is saved in your `layouts.json`; the old one is copied to `backups` first. **Undo** (Ctrl+Z) works until you save.
+5. **Save drawing**. It is saved in your `layouts.json`; the old one is copied to `backups` first. **Undo** (Ctrl+Z) takes back one change at a time, and **Discard changes** goes back to the saved drawing.
 
 Tick **Show the photo in the control panel too** if you want the photo behind the drawing in the normal view as well.
 Left- and right-hand panels that share a drawing with `same_as` are saved into the shared drawing, so both change.

@@ -41,7 +41,7 @@ The control panel shows a card for each device the bridge found:
   are missing.
 - Devices whose profile has no LEDs (most sticks) are left out.
 
-Plugged in a device later? Press **Find new devices** at the top of the control panel and tick the ones to add.
+Plugged in a device later? Press **Find new devices** in the *Panels* tab and tick the ones to add.
 
 If the log says it cannot find `VPC_LED_Control.exe`, fix `vpc_led_control.exe` in `config.json` (normally
 `C:\Program Files (x86)\VPC Software Suite\tools\VPC_LED_Control.exe`) and press **Reload config**.
@@ -69,5 +69,5 @@ being distracting.
 
 ## 7. Start with Windows (optional)
 
-Tick **Start with Windows** in the tray menu or at the top of the control panel. It only affects your Windows user
+Tick **Start with Windows** in the tray menu or in the control panel's *Settings* tab. It only affects your Windows user
 and needs no admin rights. If you move the exe, tick it again.

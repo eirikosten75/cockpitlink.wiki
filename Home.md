@@ -13,6 +13,7 @@ It runs quietly in the tray, reads MSFS through SimConnect, and drives the LEDs 
 | 🚀 [Getting started](Getting-started) | Install, connect your panels and make your first rule – step by step |
 | 🍳 [Rule cookbook](Rule-cookbook) | Ready-made rules for gear, flaps, canopy, brakes, lights and more |
 | 🔌 [Using LVARs](Using-LVARs) | Use aircraft-specific L-variables (A2A, PMDG, Fenix …) |
+| ✈️ [Aircraft profiles](Aircraft-profiles) | Different rules for some aircraft, switched automatically or by hand |
 | 🖼️ [Panel drawings](Panel-drawings) | Draw your own panel in the control panel |
 | 🎛️ [Supported devices](Supported-devices) | Devices with ready-made drawings, and how to add others |
 | ❓ [FAQ and troubleshooting](FAQ-and-troubleshooting) | Common questions and fixes |
