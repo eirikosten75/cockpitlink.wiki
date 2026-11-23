@@ -7,8 +7,10 @@ This walks you from download to your first working LED. It takes about 15 minute
 - Windows 10 or 11.
 - Microsoft Flight Simulator 2020 or 2024.
 - One or more Virpil devices with LEDs (control panels, throttles, the SharKa-50 panel …).
-- **VPC Software Suite** from Virpil, installed. It contains `VPC_LED_Control.exe`, which the bridge uses to set the
-  LEDs. Use the same version as the VPC Configuration Tool your devices were set up with.
+- **VPC Software Suite VPC-JOY-20261027 or newer** from Virpil, installed, and **the firmware of your devices updated**
+  with its VPC Configuration Tool (required since bridge 2.0 – that firmware numbers the LEDs differently). It contains
+  `VPC_LED_Control.exe`, which the bridge uses to set the LEDs. The control panel warns you at the top if the VPC
+  software or a device's firmware is too old.
 
 ## 2. Install
 
@@ -36,7 +38,7 @@ The control panel shows a card for each device the bridge found:
 - **Known panels** (see [Supported devices](Supported-devices)) come complete: LED names, a drawing and example
   rules (gear, flaps, parking brake, lights and more).
 - **Other devices** get the LEDs from their newest VPC Configuration Tool profile, named `led01`, `led02` … If there
-  is no profile, LEDs 05–24 are guessed. Press **Setup** on the card and **Walk through one by one**: each LED blinks
+  is no profile, LEDs 01–20 are guessed. Press **Setup** on the card and **Walk through one by one**: each LED blinks
   white on the real panel in turn – type a name (e.g. `b3`) and press Enter. **Try command number** finds LEDs that
   are missing.
 - Devices whose profile has no LEDs (most sticks) are left out.
