@@ -19,6 +19,17 @@ own drawing*. Changes to `layouts.json` show up within a second – no restart o
 undo it, open the editor and press **Go back to the library drawing**. Your own drawings of other panels can be
 removed the same way (**Delete this drawing**).
 
+## Use a library drawing (1.8 and later)
+
+At the top of the *Drawings* tab you can choose any drawing in the library for the panel shown – for a panel the bridge
+does not recognise, a module you have swapped (such as a Vector module) or a grip on another base. Choose *This panel's
+own drawing* to go back.
+
+- If the library knows the LED numbers, tick **also add its LED names**: they are added as extra names, so your
+  existing names and rules keep working.
+- Spots in the drawing that no LED on the panel has yet are shown **dashed**. In **Setup**, the names the drawing
+  expects are listed as buttons: select an LED (or use *Walk through one by one*) and click the name it should have.
+
 ## Make or change a drawing in the control panel (1.5 and later)
 
 Open the **Drawings** tab and choose the panel, or press **Edit drawing** on the panel in the *Panels* tab (**Make drawing** if it has none yet). (In 1.6 and older the editor opens as a window.)

@@ -8,12 +8,14 @@ but the order below is the plan. Ideas and feedback are welcome in the
 
 ### More panels in the library
 
-The library has the four panels that have been checked on real hardware. Public sources do not give reliable PIDs
-and LED order for other panels (such as **Control Panel #3**), so they are not guessed – they are added when owners
-send them in with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml).
+The library has the panels and the grip that have been checked on real hardware, and – since 1.8 – unverified
+drawings of Control Panel #3, the VMAX Prime Throttle, the Vector modules, the VEGA yoke handle and the FLNKR grip, made
+from pictures. They become verified when owners check them and send in PIDs and LED numbers with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml).
 
 ## Done
 
+- **1.8** – Grip LEDs on stick bases, *Use a library drawing*, and more devices in the drawing library (see
+  [Supported devices](Supported-devices)).
 - **1.7** – [Aircraft profiles](Aircraft-profiles): extra rules for some aircraft, switched automatically from the
   aircraft name or by hand, with export and import. The control panel is organised in tabs.
 - **1.6** – [Library of panel drawings](Panel-drawings), marked verified or unverified; library drawings can be
