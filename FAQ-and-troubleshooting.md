@@ -42,11 +42,12 @@ so it is never overwritten – and neither is `layouts.json` with your own drawi
 **“Could not find VPC_LED_Control.exe”**
 The path in `config.json` is wrong, or the VPC Software Suite is not installed.
 
-**VPC_LED_Control fails** (red *LED writes failing*)
-**The wrong LEDs light up, and the last few never do:** the device has firmware older than 20261027, which numbers the
-LEDs 4 higher. Bridge 2.0 needs VPC Software Suite VPC-JOY-20261027 and updated firmware – update the firmware in VPC
-Configuration Tool. (The top bar says *Update firmware* or *VPC software too old*.)
+**The wrong LEDs light up, and the last few never do**
+The device has firmware older than 20261027, which numbers the LEDs 4 higher. Bridge 2.0 needs VPC Software Suite
+VPC-JOY-20261027 and updated firmware – update the firmware in VPC Configuration Tool. (The top bar says *Update
+firmware* or *VPC software too old*.)
 
+**VPC_LED_Control fails** (red *LED writes failing*)
 It must be the same version as the VPC Configuration Tool your firmware setup was made with. After updating the VPC
 Software Suite, update the firmware of your devices too, and check in VPC Configuration Tool that each device still
 has its own profile.
