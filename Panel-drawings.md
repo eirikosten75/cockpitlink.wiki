@@ -48,6 +48,10 @@ Open the **Drawings** tab and choose the panel, or press **Edit drawing** on the
 Tick **Show the photo in the control panel too** if you want the photo behind the drawing in the normal view as well.
 Left- and right-hand panels that share a drawing with `same_as` are saved into the shared drawing, so both change.
 
+The editor shows the drawing large, so it is easy to place things. In the *Panels* tab the same drawing is scaled to
+the window: positions and sizes are in per cent of the drawing, so everything stays in place, and a wide or tall
+drawing gets about the same area as a Virpil panel and is never taller than the window (2.2.2 and later).
+
 ## Make a drawing by hand
 
 1. **Take a photo** of the panel straight from the front, as square-on as possible.

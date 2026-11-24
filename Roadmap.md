@@ -14,6 +14,8 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **2.2.1 / 2.2.2** – The control panel follows the window size, also on phones; drawings of any shape fit the
+  Panels tab.
 - **2.2** – The Panels tab works like SPAD.neXt: choose a panel on the left, click an LED and see and make
   its rules on the right.
 - **2.1** – [Back up and share](Back-up-and-share): export the whole setup or one panel to a file, and import
