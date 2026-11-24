@@ -5,6 +5,7 @@
 - [Rule cookbook](Rule-cookbook)
 - [Using LVARs](Using-LVARs)
 - [Aircraft profiles](Aircraft-profiles)
+- [Back up and share](Back-up-and-share)
 
 **Devices**
 - [Supported devices](Supported-devices)

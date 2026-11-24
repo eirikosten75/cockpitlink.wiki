@@ -14,6 +14,8 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **2.1** – [Back up and share](Back-up-and-share): export the whole setup or one panel to a file, and import
+  it with a preview of what changes.
 - **2.0** – Made for Virpil firmware 20261027 (VPC-JOY-20261027, required): its LED numbers 01–20 are used
   everywhere, older configs are converted, and the control panel warns about old VPC software or firmware.
 - **1.9** – LED control status in the top bar (VPC_LED_Control found, writes OK, devices plugged in).
