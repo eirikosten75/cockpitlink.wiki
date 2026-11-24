@@ -14,6 +14,8 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **2.2** – The Panels tab works like SPAD.neXt: choose a panel on the left, click an LED and see and make
+  its rules on the right.
 - **2.1** – [Back up and share](Back-up-and-share): export the whole setup or one panel to a file, and import
   it with a preview of what changes.
 - **2.0** – Made for Virpil firmware 20261027 (VPC-JOY-20261027, required): its LED numbers 01–20 are used
