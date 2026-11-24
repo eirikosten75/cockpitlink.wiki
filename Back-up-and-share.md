@@ -10,7 +10,7 @@ another Virpil owner.
   `VirpilLedBridge-setup-<date>.vlb-setup.json`. It holds all your devices with their LED names, the rules for all
   aircraft, your aircraft profiles, base colours, your own colours, your drawings from `layouts.json` and the general
   settings (update rate, blink speed, the colours when MSFS is not connected and on exit, profiles on/off).
-- **One panel:** press **Export** on the panel's card in the **Panels** tab. The file holds that panel's LED names,
+- **One panel:** choose the panel in the **Panels** tab and press **Export** above its drawing. The file holds that panel's LED names,
   its drawing (if you made or changed one), the rules that drive its LEDs – also those in aircraft profiles – its base
   colour, and the colours of your own those rules use.
 

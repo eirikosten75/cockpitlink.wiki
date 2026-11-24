@@ -54,9 +54,10 @@ See [Supported devices](Supported-devices) for panels that already have a drawin
 
 Let's light an LED green when the parking brake is set.
 
-1. Press **New rule**.
-2. Name: `Parking brake`.
-3. Panel and LED: the LED you want to use.
+1. In the **Panels** tab, choose the panel in the list on the left and click the LED you want to use. Its rules are
+   shown on the right.
+2. Press **+ New rule for this LED**. The panel and LED are already filled in.
+3. Name: `Parking brake`.
 4. Simvar: type `parking` and choose `BRAKE_PARKING_POSITION`. With MSFS running, the current value is shown.
 5. States: `> 0` → a red colour, and *otherwise (always)* → **Base colour**.
 6. Press **Save rule**.
