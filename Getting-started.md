@@ -62,6 +62,10 @@ Let's light an LED green when the parking brake is set.
 5. States: `> 0` → a red colour, and *otherwise (always)* → **Base colour**.
 6. Press **Save rule**.
 
+![The Panels tab with the parking brake LED chosen and its rule on the right](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/overview-dark.png)
+
+![The rule editor: simvar, LED, and the states with their colours](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/rule-editor-dark.png)
+
 Start MSFS, toggle the parking brake, and watch the LED. More examples are in the [Rule cookbook](Rule-cookbook).
 
 ## 6. Base colours

@@ -6,6 +6,8 @@ gear position, flaps, canopy, parking brake, autopilot, or any L-variable your a
 It runs quietly in the tray, reads MSFS through SimConnect, and drives the LEDs with Virpil's own
 `VPC_LED_Control.exe`. Everything is set up in a local control panel in your browser – no programming needed.
 
+![The Panels tab: list of panels, the chosen panel with its LEDs live, and the rules for the clicked LED](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/overview-dark.png)
+
 ## Start here
 
 | | |
