@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/eirikosten75/cockpitlink/main/docs/images/cockpitlink-logo.svg" alt="CockpitLink logo" width="96" align="right">
+
 # CockpitLink wiki
 
 *CockpitLink was called Virpil LED Bridge before version 3.0 – it is the same program. To update, see
