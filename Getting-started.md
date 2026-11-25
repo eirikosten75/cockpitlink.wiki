@@ -16,8 +16,8 @@ This walks you from download to your first working LED. It takes about 15 minute
 
 1. Download `CockpitLink-vX.Y.Z.zip` from the
    [latest release](https://github.com/eirikosten75/cockpitlink/releases/latest).
-2. Unzip it to a folder you can write to, for example `Documents\CockpitLink`. Avoid `C:\Program Files` – the
-   bridge saves your settings next to the exe.
+2. Unzip it to a folder of your choice, for example `Documents\CockpitLink` or `C:\Program Files\CockpitLink`.
+   Your settings are not kept there but in `%LOCALAPPDATA%\CockpitLink` (see below).
 3. Plug in your Virpil devices before the first start.
 
 > Windows may warn that the exe is from an unknown publisher. Choose **More info → Run anyway**. Some antivirus tools
@@ -26,7 +26,8 @@ This walks you from download to your first working LED. It takes about 15 minute
 ## 3. Start it
 
 Double-click `CockpitLink.exe`. On the first start it finds your Virpil devices and writes your own
-`config.json` next to the exe. Nothing opens – look for the icon in the system tray (it may be hidden under the
+`config.json` in its data folder, `%LOCALAPPDATA%\CockpitLink` – *Settings → About → Open data folder* opens it
+(version 3.1 and later; before that the files were next to the exe). Nothing opens – look for the icon in the system tray (it may be hidden under the
 **^** arrow). Double-click it to open the **control panel** at http://127.0.0.1:8765/.
 
 The version number is shown next to the title and at the top of the tray icon's right-click menu.

@@ -14,6 +14,9 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **3.1** – Your setup is kept in `%LOCALAPPDATA%\CockpitLink` (portable mode with `portable.txt`), with *Open data
+  folder* in Settings and the tray – the groundwork for the Microsoft Store version.
+- **3.0.1** – New logo.
 - **3.0** – New name: Virpil LED Bridge is now **CockpitLink**. Same program, settings and files; files exported
   before 3.0 can still be imported.
 - **2.2.1 / 2.2.2** – The control panel follows the window size, also on phones; drawings of any shape fit the

@@ -9,7 +9,7 @@ shown as a simple grid, which works just as well.
   [`layouts`](https://github.com/eirikosten75/cockpitlink/tree/main/layouts) folder. Each is marked
   **verified** (checked on a real panel) or **unverified** (made from pictures – the control panel then says so under
   the drawing, and you should check it with *Setup → Walk through one by one*).
-- **Your own drawings and changes** – in `layouts.json` next to `config.json`. A drawing there wins over the library
+- **Your own drawings and changes** – in `layouts.json` in the data folder (next to `config.json`). A drawing there wins over the library
   drawing for the same PID. Updates never touch this file, and it is not in the zip.
 
 Under each drawing the control panel says which it is: *Library drawing*, *Library drawing, changed by you* or *Your
@@ -36,7 +36,7 @@ Open the **Drawings** tab and choose the panel, or press **Edit drawing** on the
 
 1. **Load a photo** (optional): take a photo of the panel straight from the front, crop it to the panel face and
    choose it with **Photo …**. Press **Match photo shape** so the drawing gets the same proportions. The photo stays
-   on your PC in the `photos` folder next to `config.json` – it is not part of `layouts.json`.
+   on your PC in the `photos` folder in the data folder – it is not part of `layouts.json`.
 2. **Move the LEDs** onto the buttons and lamps: drag them, or select one and use the arrow keys (Shift = larger
    steps). Under *Selected* you can change the shape (button, round or long lamp) and the label, and press **Blink on
    the panel** to see which LED it is.
