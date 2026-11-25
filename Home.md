@@ -1,12 +1,15 @@
-# Virpil LED Bridge wiki
+# CockpitLink wiki
 
-**Virpil LED Bridge** lights the LEDs on your Virpil panels from what happens in Microsoft Flight Simulator 2020/2024 –
+*CockpitLink was called Virpil LED Bridge before version 3.0 – it is the same program. To update, see
+[Updating from Virpil LED Bridge](https://github.com/eirikosten75/cockpitlink#updating-from-virpil-led-bridge).*
+
+**CockpitLink** lights the LEDs on your Virpil panels from what happens in Microsoft Flight Simulator 2020/2024 –
 gear position, flaps, canopy, parking brake, autopilot, or any L-variable your aircraft uses.
 
 It runs quietly in the tray, reads MSFS through SimConnect, and drives the LEDs with Virpil's own
 `VPC_LED_Control.exe`. Everything is set up in a local control panel in your browser – no programming needed.
 
-![The Panels tab: list of panels, the chosen panel with its LEDs live, and the rules for the clicked LED](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/overview-dark.png)
+![The Panels tab: list of panels, the chosen panel with its LEDs live, and the rules for the clicked LED](https://raw.githubusercontent.com/eirikosten75/cockpitlink/main/docs/images/overview-dark.png)
 
 ## Start here
 
@@ -24,16 +27,16 @@ It runs quietly in the tray, reads MSFS through SimConnect, and drives the LEDs 
 ## Download
 
 Get the latest version from the
-[Releases page](https://github.com/eirikosten75/virpil-led-bridge/releases/latest). The zip contains the exe – no
+[Releases page](https://github.com/eirikosten75/cockpitlink/releases/latest). The zip contains the exe – no
 Python needed.
 
 ## The README and the wiki
 
-The [README](https://github.com/eirikosten75/virpil-led-bridge#readme) is the reference: every option, the API and
+The [README](https://github.com/eirikosten75/cockpitlink#readme) is the reference: every option, the API and
 how to build from source. This wiki is the practical side: walkthroughs, examples and tips.
 
 ## Get involved
 
-Found a bug or have an idea? [Open an issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose).
+Found a bug or have an idea? [Open an issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose).
 Drawings of more panels and rules for your favourite aircraft are very welcome – see
-[CONTRIBUTING.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/eirikosten75/cockpitlink/blob/main/CONTRIBUTING.md).

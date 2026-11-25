@@ -7,7 +7,7 @@ another Virpil owner.
 ## Export
 
 - **Everything:** *Settings → Back up and share → Export setup …* saves a file called
-  `VirpilLedBridge-setup-<date>.vlb-setup.json`. It holds all your devices with their LED names, the rules for all
+  `CockpitLink-setup-<date>.cockpitlink-setup.json`. It holds all your devices with their LED names, the rules for all
   aircraft, your aircraft profiles, base colours, your own colours, your drawings from `layouts.json` and the general
   settings (update rate, blink speed, the colours when MSFS is not connected and on exit, profiles on/off).
 - **One panel:** choose the panel in the **Panels** tab and press **Export** above its drawing. The file holds that panel's LED names,
@@ -46,5 +46,5 @@ for the old Virpil firmware (before VPC-JOY-20261027) has its LED numbers conver
 3. The other owner chooses *Settings → Import …*, and *Replace* for their panel.
 
 If you think the drawing and LED names would help everyone with that panel, send them in with the
-[panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml) too,
+[panel information form](https://github.com/eirikosten75/cockpitlink/issues/new?template=panel_info.yml) too,
 so they can go into the library.

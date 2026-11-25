@@ -3,7 +3,7 @@
 ## Questions
 
 **Do I need Python?**
-No. The exe from the [Releases page](https://github.com/eirikosten75/virpil-led-bridge/releases/latest) has everything
+No. The exe from the [Releases page](https://github.com/eirikosten75/cockpitlink/releases/latest) has everything
 built in. Python is only needed if you want to change the code.
 
 **Do I need SPAD.neXt, MobiFlight or FSUIPC?**
@@ -23,7 +23,7 @@ Yes – they are checked top to bottom and the last one that sets the LED wins.
 That is what the Virpil hardware supports: 0, 64, 128 and 255 per colour channel. Other values are rounded.
 
 **How do I update to a new version?**
-Quit the bridge, replace `VirpilLedBridge.exe` with the new one, and start it again. Your own `config.json` is not in the zip,
+Quit the bridge, replace `CockpitLink.exe` with the new one, and start it again. Your own `config.json` is not in the zip,
 so it is never overwritten – and neither is `layouts.json` with your own drawings (from 1.6 it is not in the zip either).
 
 ## Troubleshooting
@@ -81,5 +81,5 @@ device.
 Exes built with PyInstaller are sometimes flagged by mistake. Choose *More info → Run anyway*, add an exception for
 the folder, or run from Python.
 
-Still stuck? [Open an issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) with the version,
+Still stuck? [Open an issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose) with the version,
 your devices and the relevant lines from the log.

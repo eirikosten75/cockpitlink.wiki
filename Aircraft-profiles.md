@@ -59,14 +59,14 @@ settings.
 
 ## Share a profile
 
-- **Export …** in a profile's settings saves it as a `.vlb-profile.json` file.
+- **Export …** in a profile's settings saves it as a `.cockpitlink-profile.json` file.
 - **Import …** in the Rules tab adds a profile from such a file.
 
 Devices are matched by their name in `config.json`, their USB PID or their product name. Rules for devices or LEDs you
 do not have are left out, and the message after the import says which. Custom colours used by the profile come along.
 
 Made a good profile for a popular aircraft? Share it in an
-[issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose) so others can use it.
+[issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose) so others can use it.
 
 ## In config.json
 

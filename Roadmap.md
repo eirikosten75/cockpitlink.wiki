@@ -1,8 +1,8 @@
 # Roadmap
 
-What is planned for Virpil LED Bridge, and what has been done. This is a spare-time project, so there are no dates –
+What is planned for CockpitLink, and what has been done. This is a spare-time project, so there are no dates –
 but the order below is the plan. Ideas and feedback are welcome in the
-[issues](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose).
+[issues](https://github.com/eirikosten75/cockpitlink/issues/new/choose).
 
 ## Next
 
@@ -10,10 +10,12 @@ but the order below is the plan. Ideas and feedback are welcome in the
 
 The library has the panels and the grip that have been checked on real hardware, and – since 1.8 – unverified
 drawings of Control Panel #3, the VMAX Prime Throttle, the Vector modules, the VEGA yoke handle and the FLNKR grip, made
-from pictures. They become verified when owners check them and send in PIDs and LED numbers with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml).
+from pictures. They become verified when owners check them and send in PIDs and LED numbers with the [panel information form](https://github.com/eirikosten75/cockpitlink/issues/new?template=panel_info.yml).
 
 ## Done
 
+- **3.0** – New name: Virpil LED Bridge is now **CockpitLink**. Same program, settings and files; files exported
+  before 3.0 can still be imported.
 - **2.2.1 / 2.2.2** – The control panel follows the window size, also on phones; drawings of any shape fit the
   Panels tab.
 - **2.2** – The Panels tab works like SPAD.neXt: choose a panel on the left, click an LED and see and make
@@ -42,4 +44,4 @@ from pictures. They become verified when owners check them and send in PIDs and 
 - **1.2** – First public release: rules, control panel, LED setup, panel drawings in `layouts.json`,
   *Start with Windows*.
 
-See [CHANGELOG.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CHANGELOG.md) for details.
+See [CHANGELOG.md](https://github.com/eirikosten75/cockpitlink/blob/main/CHANGELOG.md) for details.

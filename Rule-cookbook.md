@@ -167,4 +167,4 @@ you want a default.
 - Turn a rule off temporarily with the switch in the rules list (`"enabled": false`).
 
 Have a good rule for a specific aircraft? Share it in an
-[issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose)!
+[issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose)!

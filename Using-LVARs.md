@@ -53,4 +53,4 @@ Tested LVARs (MSFS 2024):
 | `L:FuelPumpPressure` | Rises to about 3 when the fuel pump runs, then falls slowly to 0 |
 
 Found more useful LVARs for an aircraft? Please add them here or share them in an
-[issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose).
+[issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose).

@@ -6,7 +6,7 @@ shown as a simple grid, which works just as well.
 ## Where the drawings come from (1.6 and later)
 
 - **The library** – drawings built into the bridge, one file per panel in the
-  [`layouts`](https://github.com/eirikosten75/virpil-led-bridge/tree/main/layouts) folder. Each is marked
+  [`layouts`](https://github.com/eirikosten75/cockpitlink/tree/main/layouts) folder. Each is marked
   **verified** (checked on a real panel) or **unverified** (made from pictures – the control panel then says so under
   the drawing, and you should check it with *Setup → Walk through one by one*).
 - **Your own drawings and changes** – in `layouts.json` next to `config.json`. A drawing there wins over the library
@@ -94,7 +94,7 @@ LEDs that exist in `config.json` but not in the drawing are shown in a grid unde
 ## Share your drawing
 
 Drawings of more Virpil panels are very welcome – they make the library grow. Fill in the
-[panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml) with the PID, the LED names and numbers and your drawing from
+[panel information form](https://github.com/eirikosten75/cockpitlink/issues/new?template=panel_info.yml) with the PID, the LED names and numbers and your drawing from
 `layouts.json`, or open a pull request that adds a file to the `layouts` folder (see
-[CONTRIBUTING.md](https://github.com/eirikosten75/virpil-led-bridge/blob/main/CONTRIBUTING.md)). See
+[CONTRIBUTING.md](https://github.com/eirikosten75/cockpitlink/blob/main/CONTRIBUTING.md)). See
 [Supported devices](Supported-devices) for what is already there.

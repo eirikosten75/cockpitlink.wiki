@@ -14,9 +14,9 @@ This walks you from download to your first working LED. It takes about 15 minute
 
 ## 2. Install
 
-1. Download `VirpilLedBridge-vX.Y.Z.zip` from the
-   [latest release](https://github.com/eirikosten75/virpil-led-bridge/releases/latest).
-2. Unzip it to a folder you can write to, for example `Documents\VirpilLedBridge`. Avoid `C:\Program Files` – the
+1. Download `CockpitLink-vX.Y.Z.zip` from the
+   [latest release](https://github.com/eirikosten75/cockpitlink/releases/latest).
+2. Unzip it to a folder you can write to, for example `Documents\CockpitLink`. Avoid `C:\Program Files` – the
    bridge saves your settings next to the exe.
 3. Plug in your Virpil devices before the first start.
 
@@ -25,7 +25,7 @@ This walks you from download to your first working LED. It takes about 15 minute
 
 ## 3. Start it
 
-Double-click `VirpilLedBridge.exe`. On the first start it finds your Virpil devices and writes your own
+Double-click `CockpitLink.exe`. On the first start it finds your Virpil devices and writes your own
 `config.json` next to the exe. Nothing opens – look for the icon in the system tray (it may be hidden under the
 **^** arrow). Double-click it to open the **control panel** at http://127.0.0.1:8765/.
 
@@ -62,9 +62,9 @@ Let's light an LED green when the parking brake is set.
 5. States: `> 0` → a red colour, and *otherwise (always)* → **Base colour**.
 6. Press **Save rule**.
 
-![The Panels tab with the parking brake LED chosen and its rule on the right](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/overview-dark.png)
+![The Panels tab with the parking brake LED chosen and its rule on the right](https://raw.githubusercontent.com/eirikosten75/cockpitlink/main/docs/images/overview-dark.png)
 
-![The rule editor: simvar, LED, and the states with their colours](https://raw.githubusercontent.com/eirikosten75/virpil-led-bridge/main/docs/images/rule-editor-dark.png)
+![The rule editor: simvar, LED, and the states with their colours](https://raw.githubusercontent.com/eirikosten75/cockpitlink/main/docs/images/rule-editor-dark.png)
 
 Start MSFS, toggle the parking brake, and watch the LED. More examples are in the [Rule cookbook](Rule-cookbook).
 

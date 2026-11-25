@@ -16,6 +16,6 @@
 - [Roadmap](Roadmap)
 
 **Links**
-- [Download](https://github.com/eirikosten75/virpil-led-bridge/releases/latest)
-- [README](https://github.com/eirikosten75/virpil-led-bridge#readme)
-- [Report an issue](https://github.com/eirikosten75/virpil-led-bridge/issues/new/choose)
+- [Download](https://github.com/eirikosten75/cockpitlink/releases/latest)
+- [README](https://github.com/eirikosten75/cockpitlink#readme)
+- [Report an issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose)

@@ -22,7 +22,7 @@ PID has been changed.
 
 These are in the drawing library, made from pictures and marked **unverified** – the control panel says so under the
 drawing. If you own one, please check the LEDs with **Setup → Walk through one by one** and send what you find with the
-[panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml), so the drawing can be marked verified.
+[panel information form](https://github.com/eirikosten75/cockpitlink/issues/new?template=panel_info.yml), so the drawing can be marked verified.
 
 | Device | How the bridge finds it | LEDs (assumed) |
 |---|---|---|
@@ -54,7 +54,7 @@ It will most likely still work:
    **Drawings → Use a library drawing**; otherwise press **Make drawing** on its card to draw it yourself – see
    [Panel drawings](Panel-drawings).
 
-When you have it working, please send its details with the [panel information form](https://github.com/eirikosten75/virpil-led-bridge/issues/new?template=panel_info.yml), so it can be
+When you have it working, please send its details with the [panel information form](https://github.com/eirikosten75/cockpitlink/issues/new?template=panel_info.yml), so it can be
 added to the library and to this list.
 
 ## LEDs controlled by the device itself
