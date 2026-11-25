@@ -14,6 +14,7 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
+- **3.2** – Ready for the Microsoft Store: an MSIX package is built with each release; a privacy policy.
 - **3.1** – Your setup is kept in `%LOCALAPPDATA%\CockpitLink` (portable mode with `portable.txt`), with *Open data
   folder* in Settings and the tray – the groundwork for the Microsoft Store version.
 - **3.0.1** – New logo.

@@ -14,6 +14,7 @@
 **Help**
 - [FAQ and troubleshooting](FAQ-and-troubleshooting)
 - [Roadmap](Roadmap)
+- [Privacy policy](Privacy-policy)
 
 **Links**
 - [Download](https://github.com/eirikosten75/cockpitlink/releases/latest)
