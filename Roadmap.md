@@ -14,7 +14,8 @@ from pictures. They become verified when owners check them and send in PIDs and 
 
 ## Done
 
-- **3.2** – Ready for the Microsoft Store: an MSIX package is built with each release; a privacy policy.
+- **3.2** – In the [Microsoft Store](https://apps.microsoft.com/detail/9PD2QM3K4D3X) since 26 November 2026; an MSIX
+  package is built with each release; a privacy policy.
 - **3.1** – Your setup is kept in `%LOCALAPPDATA%\CockpitLink` (portable mode with `portable.txt`), with *Open data
   folder* in Settings and the tray – the groundwork for the Microsoft Store version.
 - **3.0.1** – New logo.
@@ -22,7 +23,7 @@ from pictures. They become verified when owners check them and send in PIDs and 
   before 3.0 can still be imported.
 - **2.2.1 / 2.2.2** – The control panel follows the window size, also on phones; drawings of any shape fit the
   Panels tab.
-- **2.2** – The Panels tab works like SPAD.neXt: choose a panel on the left, click an LED and see and make
+- **2.2** – New layout for the Panels tab: choose a panel on the left, click an LED and see and make
   its rules on the right.
 - **2.1** – [Back up and share](Back-up-and-share): export the whole setup or one panel to a file, and import
   it with a preview of what changes.

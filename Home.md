@@ -28,9 +28,12 @@ It runs quietly in the tray, reads MSFS through SimConnect, and drives the LEDs 
 
 ## Download
 
-Get the latest version from the
+<a href="https://apps.microsoft.com/detail/9PD2QM3K4D3X?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get CockpitLink from the Microsoft Store"></a>
+
+Get CockpitLink from the [Microsoft Store](https://apps.microsoft.com/detail/9PD2QM3K4D3X) – it installs and updates
+by itself – or download the zip from the
 [Releases page](https://github.com/eirikosten75/cockpitlink/releases/latest). The zip contains the exe – no
-Python needed.
+Python needed. Both are the same program.
 
 ## The README and the wiki
 

@@ -17,6 +17,7 @@
 - [Privacy policy](Privacy-policy)
 
 **Links**
-- [Download](https://github.com/eirikosten75/cockpitlink/releases/latest)
+- [Microsoft Store](https://apps.microsoft.com/detail/9PD2QM3K4D3X)
+- [Download (zip)](https://github.com/eirikosten75/cockpitlink/releases/latest)
 - [README](https://github.com/eirikosten75/cockpitlink#readme)
 - [Report an issue](https://github.com/eirikosten75/cockpitlink/issues/new/choose)

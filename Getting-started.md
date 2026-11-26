@@ -14,6 +14,12 @@ This walks you from download to your first working LED. It takes about 15 minute
 
 ## 2. Install
 
+**From the Microsoft Store (easiest):** install [CockpitLink from the Microsoft Store](https://apps.microsoft.com/detail/9PD2QM3K4D3X),
+plug in your Virpil devices and go on to step 3 – start it from the Start menu instead of double-clicking the exe. The
+Store keeps it updated.
+
+**Or from GitHub (zip):**
+
 1. Download `CockpitLink-vX.Y.Z.zip` from the
    [latest release](https://github.com/eirikosten75/cockpitlink/releases/latest).
 2. Unzip it to a folder of your choice, for example `Documents\CockpitLink` or `C:\Program Files\CockpitLink`.
